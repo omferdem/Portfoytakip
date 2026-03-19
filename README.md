@@ -1,0 +1,2 @@
+# Portfoytakip
+BIST portfoy takibi 
